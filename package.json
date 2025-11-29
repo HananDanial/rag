@@ -1,0 +1,17 @@
+{
+  "name": "rag-recipes-js",
+  "version": "1.0.0",
+  "description": "RAG-based Recipe Q&A (Node.js) — embeddings, retrieval, CLI, evaluation",
+  "type": "module",
+  "main": "cli.js",
+  "scripts": {
+    "build": "node scripts/create-embeddings.js",
+    "start": "node cli.js",
+    "eval": "node evaluate.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "openai": "^4.9.0",
+    "readline-sync": "^1.4.10"
+  }
+}
